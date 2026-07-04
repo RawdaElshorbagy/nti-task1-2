@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+.total{
+    background-color: rgba(16, 97, 218, 0.897);
+}
+h1{
+    color: white;
+    text-align: center;
+    line-height: 200px;
+}
+.container{
+    margin: 30px;
+}
+.form{
+    margin-bottom:30px;
+}
+.boxs{
+    border: 1px solid rgba(49, 49, 49, 0.274);
+    min-height: 200px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+.task{
+    border: 1px solid rgba(49, 49, 49, 0.274);
+    padding: 25px;
+    border-radius: 5px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+.but{
+    border: none;
+    background-color: rgb(9, 170, 9);
+    color: white;
+    padding: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
